@@ -1,6 +1,6 @@
 # avatar-media-mcp
 
-**A Rust MCP server that gives [CHA0S AOE](https://github.com/cha0skvlt/CHA0S_AOE) hands for generative media with avatars** — identity, face swap, voice, frames, clips, the final cut, and a budget it refuses to exceed.
+**A Rust MCP server that gives [CHA0S AOE](https://github.com/egrossbart/CHA0S_AOE) hands for generative media with avatars** — identity, face swap, voice, frames, clips, the final cut, and a budget it refuses to exceed.
 
 ![Rust](https://img.shields.io/badge/rust-edition_2024-000000?logo=rust&logoColor=white)
 ![MCP](https://img.shields.io/badge/MCP-rmcp_0.3-6E4AFF)
@@ -111,4 +111,4 @@ cargo test --features local-identity    # 114 passing, hermetic (+1 ignored)
 redistribute it; do not use it to ship a product that competes with this software
 or with a product the licensor provides using it.
 
-Required Notice: Copyright 2026 cha0skvlt (https://github.com/cha0skvlt)
+Required Notice: Copyright 2026 Eugene Grossbart (https://github.com/egrossbart)
